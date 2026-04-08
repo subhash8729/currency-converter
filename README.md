@@ -47,5 +47,9 @@ and many more...
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/your-username/currency-converter.git
+git clone https://github.com/subhash8729/currency-converter
+```
+
+## Author
+- Subhash Dhaka
 
